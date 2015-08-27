@@ -1,5 +1,5 @@
 Welcome to the diStorm3 binary stream disassembler library project!
-
+![](http://ragestorm.net/distorm/distorm_logo.png)
 <i>No more parsing strings! - diStorm3 is really a decomposer, which means it takes an instruction and returns a binary structure which describes it rather than static text, this is great for advanced binary code analysis.</i>
 
 ==<font color="blue">diStorm3.3 is now available for <i>commercial</i> use [http://ragestorm.net/distorm/ here].</font>==
