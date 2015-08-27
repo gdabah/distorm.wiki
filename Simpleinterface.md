@@ -3,7 +3,7 @@ It's called 'simple' as opposed to the new structure-output interface. Also sinc
 This is the old interface from diStorm64, which is still accessible in diStorm3.
 
 All the information in this page are taken from _distorm.h_.
-If you want to see how to use this interface go to [CSample](CSample.md).
+If you want to see how to use this interface go to [CSample](CSample).
 
 ```
 /* Decodes modes of the disassembler, 16 bits or 32 bits or 64 bits for AMD64, x86-64. */
