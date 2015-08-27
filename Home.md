@@ -32,9 +32,9 @@ If you have more ideas, please let me know!
 Please _read_ the documentation before asking questions, everything you need is pretty much here!
 Don't forget that diStorm is open source and you can always take a look to understand how to do one thing or another, but don't do it before you really have to.
 
-For using diStorm in C refer to the [C sample code](CSample) and it's very important to understand the API too, [SimpleInterface](SimpleInterface). However, if you want to use diStorm in Python refer to the [Python] example.
+For **simply** using diStorm with the _old_ interface (a la - text output) in C, refer to the [C sample code](CSample) and it's very important to read the documentation of the API too, [right here](SimpleInterface). However, if you want to use diStorm in Python refer to the [Python](Python) example.
 
-Since diStorm3 has a new interface you can learn more about it, starting with the [showcases](Showcases) to get some idea what to expect from using the decompose functionality. Then you better see how the [structure layout](Structure_Layout) is and once you get a clue, continue to the *must read* [decompose API](DecomposeInterface).
+Since diStorm3 has a **new interface** you can learn more about it, starting with the [showcases](Showcases) to get some idea what to expect from using the decompose functionality. Then you better see how the [resulting structure layout](Structure_Layout) is and once you get a clue, continue to the ** *must read* ** [decompose API documentation](DecomposeInterface).
 
 If you feel it's enough for you and you want to jump into the water and start coding, here are a few [Tips&Tricks](TipsnTricks) that are going to make your life easier while using diStorm.
 
