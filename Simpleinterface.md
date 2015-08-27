@@ -1,4 +1,3 @@
-## Simple Interface ##
 It's called 'simple' as opposed to the new structure-output interface. Also since it returns only text. If you wish to parse the results, you should not, and instead use the new structure-output interface.
 
 This is the old interface from diStorm64, which is still accessible in diStorm3.
