@@ -8,6 +8,7 @@ will compile and install the Python module automatically.
 Alternatively, you could build it doing:
 python.exe setup.py build
 Or one step ahead to install it automatically: python.exe setup.py install
+If it doesn't work refer to [DistutilsBuild](DistutilsBuild).
 
 # Compiling the Source Code #
 There are a few files that are related to the compilation of the project: distorm.h, config.h and the makefiles.
