@@ -30,7 +30,7 @@ If you wish to convert the _DInst structure, that you got as a result from the D
   * Always set.
   * Very important to check this field before touching the other fields.
   * If it's set to FLAG\_NOT\_DECODABLE, the instruction is invalid.
-  * See [DecomposeInterface#Flags](DecomposeInterface#Flags) for more information.
+  * See [DecomposeInterface#Flags](#DecomposeInterface-Flags) for more information.
 
 <b>uint8_t segment;</b>
   * Set when one of the operands is of type O\_SMEM, O\_MEM, O\_DISP.
@@ -150,7 +150,7 @@ It's a simple bit mask that can be tested using the following values:
 ---
 
 
-### Flags ###
+### Flags(#DecomposeInterface-Flags) ###
 The 'flags' field has a few more options, they are pretty advanced though, but nothing special.
 Use the helper macros: FLAG\_GET\_OPSIZE, FLAG\_GET\_ADDRSIZE, FLAG\_GET\_PREFIX.
 FLAG\_GET\_OPSIZE returns the DecodeType (Decode16Bits, Decode32Bits or Decode64Bits) of the operand, thus it's the size of the operand.
