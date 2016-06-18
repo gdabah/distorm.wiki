@@ -1,6 +1,6 @@
 In this page I'm going to cover how to parse the Decompose output.
 
-The _DInst structure is very compact, is it designed to be as minimal as possible, knowing that diStorm is aimed for x86 and AMD64 helped in saving memory space._
+The _DInst structure is very compact, is it designed to be as minimal as possible, knowing that diStorm is aimed for x86 and AMD64 helped in saving memory space.
 
 <i>A few <b>must-follow</b> rules for using the Decompose interface:</i>
   1. Always check that the returned instruction is valid first! Do that by comparing the 'flags' field to FLAG\_NOT\_DECODABLE.
@@ -13,14 +13,14 @@ Again, the following structure was designed specially for the x86 and AMD64 arch
 If you wish to get the textual representation of either a register or an instruction. You should include 'mnemonics.h' in your project. And use GET\_REGISTER\_NAME to get the string for a given register index.
 Also, in the 'mnemonics.h' you will find other enum's that will aid your parsing, like all supported registers (R\_EAX, R\_DS, R\_CR0, etc) and opcodes (I\_MOV, I\_ADD, I\_CALL), etc.
 
-If you wish to convert the _DInst structure, that you got as a result from the Decompose function, into text, there's a new function that does just that, distorm\_format. It requires the result and the_<i>old</i> structure _DecodedInst which will hold the textual representation of the instruction, including prefixes. This will save you the hassle from converting the operands into text and taking care of the prefixes and other subtle issues. You should use the distorm\_format, rather than calling distorm\_decode on the same instruction, because it does what it name suggests, just formats the instruction as text._
+If you wish to convert the _DInst structure, that you got as a result from the Decompose function, into text, there's a new function that does just that, distorm\_format. It requires the result and the_<i>old</i> structure _DecodedInst which will hold the textual representation of the instruction, including prefixes. This will save you the hassle from converting the operands into text and taking care of the prefixes and other subtle issues. You should use the distorm\_format, rather than calling distorm\_decode on the same instruction, because it does what it name suggests, just formats the instruction as text.
 
 ### struct _DInst: ###
 
 <b>_OffsetType addr;</b>
   * Always set.
   * The virtual address of the instruction.
-  * It is determined according to the given start address of the call to the Decompose function._
+  * It is determined according to the given start address of the call to the Decompose function.
 
 <b>uint8_t size;</b>
   * Always set.
@@ -64,7 +64,7 @@ If you wish to convert the _DInst structure, that you got as a result from the D
 <b><code>_Operand ops[OPERANDS_NO];</code></b>
   * An array of 4 _Operand's.
   * However, they might be empty.
-  * See [DecomposeInterface#Operands](DecomposeInterface#Operands.md) for more information._
+  * See [DecomposeInterface#Operands](DecomposeInterface#Operands.md) for more information.
 
 <b>uint64_t disp;</b>
   * Set when one of the operands is of type O\_SMEM, O\_MEM, O\_DISP and the instruction has a displacement.
@@ -74,7 +74,7 @@ If you wish to convert the _DInst structure, that you got as a result from the D
 <b>_Value imm;</b>
   * Set when one of the operands is of type O\_IMM, O\_IMM1&O\_IMM2, O\_PTR, O\_PC.
   * The size of the immediate value itself is the Operand.size field.
-  * See [DecomposeInterface#Immediate](DecomposeInterface#Immediate.md) for more information._
+  * See [DecomposeInterface#Immediate](DecomposeInterface#Immediate.md) for more information.
 
 <b>uint16_t unusedPrefixesMask;</b>
   * Always set.
