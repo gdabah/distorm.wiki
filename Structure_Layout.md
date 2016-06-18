@@ -1,4 +1,4 @@
-For more information look at [Decompose Interface API](DecomposeInterface.md).
+For more information look at [Decompose Interface API](DecomposeInterface).
 In this page I gathered a quick reference of all the relevant structures of the new functionality in diStorm3.
 
 ```
