@@ -273,7 +273,7 @@ Note: in the past, before diStorm3 was official, the 'imm.addr' used to be the a
 
 ---
 
-Now that you read everything, you should take a look at [Showcases](Showcases.md) and you will understand what's going on. You're ready to go, good luck.
+Now that you read everything, you should take a look at [Showcases](Showcases) and you will understand what's going on. You're ready to go, good luck.
 
 ---
 
