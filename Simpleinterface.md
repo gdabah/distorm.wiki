@@ -45,7 +45,7 @@ _DecodeResult distorm_decode(
     OUT unsigned int* usedInstructionsCount);
 ```
 
-  * **codeOffset** - Virtual address of the code in the disassembly listing. It is not an offset inside _code_! It is similar to the [org](org.md) directive of Assemblers.
+  * **codeOffset** - Virtual address of the code in the disassembly listing. It is not an offset inside _code_! It is similar to the _org_ directive of Assemblers.
   * **code** - Pointer to a block of memory to disassemble.
   * **codeLen** - The maximum number of bytes that can be read from _code_.
   * **dt** - Decoding mode, either Decode16Bits, Decode32Bits or Decode64Bits.
