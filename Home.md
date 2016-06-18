@@ -1,10 +1,9 @@
 ![](http://ragestorm.net/distorm/distorm_logo.png)
 
 **Welcome to the diStorm3 binary stream disassembler library project!**
+diStorm3 is licensed under the BSD license starting with version 3.3.3.
 
 _No more parsing strings! - diStorm3 is really a decomposer, which means it takes an instruction and returns a binary structure which describes it rather than static text, this is great for advanced binary code analysis._
-
-**diStorm3.3 is now available for _commercial_ use [here](http://ragestorm.net/distorm/).**
 
 > We benchmarked five popular open-source disassembly libraries and chose diStorm3, which had the best performance (and furthermore, has complete 64-bit support).
 
@@ -25,8 +24,6 @@ The source code is very clean, readable, portable and platform independent (supp
 diStorm solely depends on the C library, therefore it can be used in embedded or kernel modules.
 
 Note that diStorm3 is backward compatible with the interface of diStorm64 (however, make sure you use the newest header files).
-
-If you have more ideas, please let me know!
 
 ### Documentation
 Please _read_ the documentation before asking questions, everything you need is pretty much here!
