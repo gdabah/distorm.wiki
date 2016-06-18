@@ -39,6 +39,6 @@ For advanced users who wish to use diStorm for real flow control analysis, this 
 
 As always, since diStorm is a stream disassembler there are some pitfalls that you may encounter, therefore this page about [stream disassembler](StreamDisassembler) might give you some ideas of good practices.
 
-If you wish to compile/build diStorm on your own, on whatever platform, refer to [build compilation environment](Build_Compilation_Environment).
+If you wish to compile/build diStorm on your own, on whatever platform, refer to [build compilation environment](BuildCompilationEnvironment).
 
-For learning a bit about x86/x64 machine code, see [x86/x64 machine code paper](x86_x64_Machine_Code). And if you want to get a depth knowledge of how the internals of diStorm work, refer to [diStorm internals paper](diStorm_Internals), though it's not up to date with diStorm3, it should give you a good idea how to start hacking your way around.
+For learning a bit about x86/x64 machine code, see [x86/x64 machine code paper](x86x64MachineCode). And if you want to get a depth knowledge of how the internals of diStorm work, refer to [diStorm internals paper](diStorm_Internals), though it's not up to date with diStorm3, it should give you a good idea how to start hacking your way around.
