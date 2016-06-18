@@ -1,5 +1,5 @@
 test<br>
-test (bla)[]
+test [bla][]
 test<br>
 test
 test
