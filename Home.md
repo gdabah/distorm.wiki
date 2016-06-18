@@ -41,4 +41,4 @@ As always, since diStorm is a stream disassembler there are some pitfalls that y
 
 If you wish to compile/build diStorm on your own, on whatever platform, refer to [build compilation environment](BuildCompilationEnvironment).
 
-For learning a bit about x86/x64 machine code, see [x86/x64 machine code paper](x86x64MachineCode). And if you want to get a depth knowledge of how the internals of diStorm work, refer to [diStorm internals paper](diStorm_Internals), though it's not up to date with diStorm3, it should give you a good idea how to start hacking your way around.
+For learning a bit about x86/x64 machine code, see [x86/x64 machine code paper](x86x64MachineCode). And if you want to get a depth knowledge of how the internals of diStorm work, refer to [diStorm internals paper](diStormInternals), though it's not up to date with diStorm3, it should give you a good idea how to start hacking your way around.
