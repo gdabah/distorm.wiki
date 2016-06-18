@@ -14,7 +14,7 @@ Return:
 list - List of tuples with the disassembled instructions,
 > each tuple consists of offset, size, mnemonic and hex strings per instruction
 
-**Note:** The first argument _offset_ is the virtual address of the _code_ block. It is **not** an offset inside _code_! It is similar to the [[org](org.md)] directive of Assemblers.
+**Note:** The first argument _offset_ is the virtual address of the _code_ block. It is **not** an offset inside _code_! It is similar to the _org_ directive of Assemblers.
 
 ### Sample 1: ###
 ```
