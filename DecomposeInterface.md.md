@@ -15,7 +15,7 @@ Also, in the 'mnemonics.h' you will find other enum's that will aid your parsing
 
 If you wish to convert the _DInst structure, that you got as a result from the Decompose function, into text, there's a new function that does just that, distorm\_format. It requires the result and the_<i>old</i> structure _DecodedInst which will hold the textual representation of the instruction, including prefixes. This will save you the hassle from converting the operands into text and taking care of the prefixes and other subtle issues. You should use the distorm\_format, rather than calling distorm\_decode on the same instruction, because it does what it name suggests, just formats the instruction as text._
 
-### struct _DInst: ###_
+### struct _DInst: ###
 
 <b>_OffsetType addr;</b>
   * Always set.
@@ -256,7 +256,7 @@ typedef union {
 		uint32_t i2;
 	} ex;
 } _Value;
-```_
+```
 
 **Important note:**
 As you can see, if the operand type is **O\_IMM**, you can get the immediate value from the sbyte, byte, ..., sqword, qword. On first glance it looks intimidating. Let me explain, in most cases you want and should use the qword or sqword parts of the union. diStorm already **signed extends** the immediates to the size of 64 bits types. So stick to them, it will be much easier for you.
