@@ -3,10 +3,10 @@ In this page I will show how to use diStorm64's interface, which only returns te
 
 To see the function declarations go to [Simple Interface](SimpleInterface).
 
-For a more complete code sample in Windows see: https://github.com/gdabah/distorm/blob/master/examples/win32/main.c
+For a more complete code sample in Windows see: https://github.com/gdabah/distorm/blob/master/examples/win32/main.cpp
 
 And for Linux:
-https://github.com/gdabah/distorm/blob/master/examples/linux/main.cpp
+https://github.com/gdabah/distorm/blob/master/examples/linux/main.c
 
 Always start with:
 ```
