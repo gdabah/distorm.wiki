@@ -30,7 +30,7 @@ If you wish to convert the _DInst structure, that you got as a result from the D
   * Always set.
   * Very important to check this field before touching the other fields.
   * If it's set to FLAG\_NOT\_DECODABLE, the instruction is invalid.
-  * See [DecomposeInterface#Flags](#Flags) for more information.
+  * See [DecomposeInterface#Flags](#DecomposeInterface-Flags) for more information.
 
 <b>uint8_t segment;</b>
   * Set when one of the operands is of type O\_SMEM, O\_MEM, O\_DISP.
