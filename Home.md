@@ -35,7 +35,7 @@ Since diStorm3 has a **new interface** you can learn more about it, starting wit
 
 If you feel it's enough for you and you want to jump into the water and start coding, here are a few [Tips&Tricks](TipsnTricks) that are going to make your life easier while using diStorm.
 
-For advanced users who wish to use diStorm for real flow control analysis, this is your guide: [flow control support documentation](Flow_Control_Support).
+For advanced users who wish to use diStorm for real flow control analysis, this is your guide: [flow control support documentation](FlowControlSupport).
 
 As always, since diStorm is a stream disassembler there are some pitfalls that you may encounter, therefore this page about [stream disassembler](StreamDisassembler) might give you some ideas of good practices.
 
