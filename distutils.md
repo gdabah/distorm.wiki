@@ -33,7 +33,7 @@ No productdir found
 error: Unable to find vcvarsall.bat
 ```
 
-Ok, now we know what the problem is. Assuming we got Visual Studio installed, we will get its Common Tool envier.
+Ok, now we know what the problem is. Assuming we got Visual Studio installed, we will get its Common Tool envar.
 ```
 C:\Users\arkon\Desktop\distorm3-1.0>set vs
 VS100COMNTOOLS=C:\Program Files (x86)\Microsoft Visual Studio 10.0\Common7\Tools\
