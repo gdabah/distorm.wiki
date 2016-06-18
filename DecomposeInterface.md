@@ -79,7 +79,7 @@ If you wish to convert the _DInst structure, that you got as a result from the D
 <b>uint16_t unusedPrefixesMask;</b>
   * Always set.
   * This field indicates which of the prefixes of the instruction were unused.
-  * There are two reasons as for why a prefix is unused, either because it didn't affect the decoding of the instruction. I.E: db 0x66; ADD AL, 1. The 0x66 (Operand Size) prefix doesn't affect the instruction in this case and therefore is unused. The other reason is when there are more than one prefix of the same type (see x86 documentation). I.E: db 0x2e, db 0x3e, MOV [EAX](EAX.md), AL. We tried to set a segment override twice, so only the last one (0x3e) is taken into account, the first one is unused.
+  * There are two reasons as for why a prefix is unused, either because it didn't affect the decoding of the instruction. I.E: db 0x66; ADD AL, 1. The 0x66 (Operand Size) prefix doesn't affect the instruction in this case and therefore is unused. The other reason is when there are more than one prefix of the same type (see x86 documentation). I.E: db 0x2e, db 0x3e, MOV [EAX], AL. We tried to set a segment override twice, so only the last one (0x3e) is taken into account, the first one is unused.
   * Normally instructions **should not** have unused prefixes. It might mean that you disassemble invalid code (or data). Or it might mean you disassemble an aligning instruction such as: 0x66, 0x66, 0x90 to fill in a space of 3 bytes to round up to next multiple of 8/16, etc.
   * A quick check to see if the instruction has unused prefixes is 'unusedPrefixesMask != 0'.
   * So which prefixes are unused really? Since this field is a mask, the first bit denotes the first byte of the instruction, and so on, starting at 'addr' field. Basically use the following code:
@@ -262,7 +262,7 @@ typedef union {
 As you can see, if the operand type is **O\_IMM**, you can get the immediate value from the sbyte, byte, ..., sqword, qword. On first glance it looks intimidating. Let me explain, in most cases you want and should use the qword or sqword parts of the union. diStorm already **signed extends** the immediates to the size of 64 bits types. So stick to them, it will be much easier for you.
 Although, you can happily use the other union-fields for accessing the same immediate, if that suits, go ahead. That's why you have the size of the immediate stored in the operand.size field.
 
-Now let's talk about the ENTER instruction, it's the only instruction so far that has **two** immediates. Now, we surely don't want to allocate a whole _Value structure for a rare used instruction. And besides since the sizeof(_Value) is 8 bytes, we can surely squeeze in a 16 bits and 8 bits immeidates inside, and that's why I added the sub-structure 'ex'.
+Now let's talk about the ENTER instruction, it's the only instruction so far that has **two** immediates. Now, we surely don't want to allocate a whole _Value structure for a rare used instruction. And besides since the sizeof(_Value) is 8 bytes, we can surely squeeze in a 16 bits and 8 bits immediates inside, and that's why I added the sub-structure 'ex'.
 So if you encounter an operand type of O\_IMM1, it means you should read the immediate from 'imm.ex.i1', and 'imm.ex.i2' for O\_IMM2.
 
 The O\_PTR type is found only in instruction that access <i>far</i> memory, such as: JMP FAR, CALL FAR, etc. So to get both the segment/selector and the offset use 'imm.ptr.seg' and 'imm.ptr.off'.
