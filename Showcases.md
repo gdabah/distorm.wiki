@@ -19,7 +19,7 @@ distorm_decompose(&ci, decodedInstructions, 1, &decodedInstructionsCount);
 
 ---
 
-If you want to learn how the _DInst is formatted take a look at [DecomposeInterface](DecomposeInterface.md), and come back later._
+If you want to learn how the _DInst is formatted take a look at [DecomposeInterface](DecomposeInterface), and come back later._
 
 ```
 NOP:
