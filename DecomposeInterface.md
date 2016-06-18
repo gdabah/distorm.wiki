@@ -150,7 +150,7 @@ It's a simple bit mask that can be tested using the following values:
 ---
 
 
-### Flags(#DecomposeInterface-Flags) ###
+### [Flags](#Flags) ###
 The 'flags' field has a few more options, they are pretty advanced though, but nothing special.
 Use the helper macros: FLAG\_GET\_OPSIZE, FLAG\_GET\_ADDRSIZE, FLAG\_GET\_PREFIX.
 FLAG\_GET\_OPSIZE returns the DecodeType (Decode16Bits, Decode32Bits or Decode64Bits) of the operand, thus it's the size of the operand.
