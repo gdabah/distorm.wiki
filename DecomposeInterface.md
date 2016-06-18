@@ -30,7 +30,7 @@ If you wish to convert the _DInst structure, that you got as a result from the D
   * Always set.
   * Very important to check this field before touching the other fields.
   * If it's set to FLAG\_NOT\_DECODABLE, the instruction is invalid.
-  * See [Flags][] for more information.
+  * See [Flags](#flags) for more information.
 
 <b>uint8_t segment;</b>
   * Set when one of the operands is of type O\_SMEM, O\_MEM, O\_DISP.
@@ -64,7 +64,7 @@ If you wish to convert the _DInst structure, that you got as a result from the D
 <b><code>_Operand ops[OPERANDS_NO];</code></b>
   * An array of 4 _Operand's.
   * However, they might be empty.
-  * See [DecomposeInterface#Operands](DecomposeInterface#Operands) for more information.
+  * See [Operands](#Operands) for more information.
 
 <b>uint64_t disp;</b>
   * Set when one of the operands is of type O\_SMEM, O\_MEM, O\_DISP and the instruction has a displacement.
@@ -74,7 +74,7 @@ If you wish to convert the _DInst structure, that you got as a result from the D
 <b>_Value imm;</b>
   * Set when one of the operands is of type O\_IMM, O\_IMM1&O\_IMM2, O\_PTR, O\_PC.
   * The size of the immediate value itself is the Operand.size field.
-  * See [Immediate][] for more information.
+  * See [Immediate](#Immediate) for more information.
 
 <b>uint16_t unusedPrefixesMask;</b>
   * Always set.
