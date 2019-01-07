@@ -30,4 +30,4 @@ for i in l:
 ```
 
 ### Sample 3: ###
-Check out the Python's sample that comes with diStorm: https://github.com/gdabah/distorm/blob/master/python/distorm3/sample.py
+Check out the Python's sample that comes with diStorm: https://github.com/gdabah/distorm/blob/master/examples/python/sample.py
