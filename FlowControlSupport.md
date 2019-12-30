@@ -43,9 +43,14 @@ Note that you can combine any of the flags below, except DF\_MAXIMUM\_ADDR16 wit
 <b>DF_STOP_ON_CMOV</b>
   * Makes the Decompose function return to the caller when any of the CMOVxx instruction was decoded.
 
+<b>DF_STOP_ON_HLT</b>
+  * Makes the Decompose function return to the caller when the HLT instruction is decoded.
+
 <b>DF_STOP_ON_FLOW_CONTROL</b>
   * Makes the Decompose function return to the caller when any of the above instructions are decoded.
 
+<b>DF_STOP_ON_PRIVILEGED</b>
+  * Tells the Decompose function to read a whole instruction and eventually to advance only by one byte and not the instruction's length. This is handy in order to try syncing on instructions starting addresses in an unknown piece of code.
 
 ---
 
