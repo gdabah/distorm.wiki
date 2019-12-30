@@ -90,7 +90,7 @@ for (int i = 0; i < sizeof(uint16_t); i++) {
 }
 ```
 
-<b>uint8_t meta;</b>
+<b>uint16_t meta;</b>
   * Always set.
   * This field holds meta information to the instruction.
   * It contains two sub-fields which should be extracted using the helper macros: META\_GET\_ISC, META\_GET\_FC.
