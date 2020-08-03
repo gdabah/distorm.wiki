@@ -53,7 +53,7 @@ Note that you can combine any of the flags below, except DF\_MAXIMUM\_ADDR16 wit
   * Tells the Decompose function to read a whole instruction and eventually to advance only by one byte and not the instruction's length. This is handy in order to try syncing on instructions starting addresses in an unknown piece of code.
 
 <b>DF_STOP_ON_UNDECODEABLE</b>
-  * Tells the Decompose function to stop on any undecodable instruction and return to caller.
+  * Tells the Decompose function to stop on any undecodable instruction and return to caller. This doesn't include the real instruction 'UD2'.
 
 <b>DF_SINGLE_BYTE_STEP</b>
   * Tells the Decompose function to decode instructions one byte at a time, instead of the instruction's length.
