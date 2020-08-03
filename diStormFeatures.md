@@ -52,14 +52,18 @@ Note that you can combine any of the flags below, except DF\_MAXIMUM\_ADDR16 wit
 <b>DF_STOP_ON_PRIVILEGED</b>
   * Tells the Decompose function to read a whole instruction and eventually to advance only by one byte and not the instruction's length. This is handy in order to try syncing on instructions starting addresses in an unknown piece of code.
 
+<b>DF_STOP_ON_UNDECODEABLE</b>
+  * Tells the Decompose function to stop on any undecodable instruction and return to caller.
+
+<b>DF_SINGLE_BYTE_STEP</b>
+  * Tells the Decompose function to decode instructions one byte at a time, instead of the instruction's length.
+
 <b>DF_FILL_EFLAGS</b>
   * Tells the Decompose function to fill in the EFLAGS-compatible fields per decoded instruction. For the 'modifiedFlagsMask', 'testedFlagsMask' and 'undefinedFlagsMask' fields.
 
 <b>DF_USE_ADDR_MASK</b>
   * Tells the Decompose function to use the 'addrMask' in CodeInfo structure instead of re-calculating it according to the decoding-mode.
 
-<b>DF_STOP_ON_UNDECODEABLE</b>
-  * Tells the Decompose function to stop on any undecodable instruction and return to caller.
 ---
 
 Note that most of the flags are telling the Decompose function when to **stop** decoding. However, the only filter is the <i>DF_RETURN_FC_ONLY</i> flag. Currently, there's no other way to filter all instruction except a specific type of instructions.
