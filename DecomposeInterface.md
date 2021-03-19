@@ -137,13 +137,13 @@ It's a simple bit mask that can be tested using the following values:
 |D\_DF | Direction Flag |
 |D\_IF | Interrupt Flag |
 
-<b>uint8_t modifiedFlags;</b>
+<b>uint16_t modifiedFlags;</b>
   * Use the above flags to check if a specific CPU flag is being modified (output) by this instruction. Only set if DF_FILL_EFLAGS is enabled, otherwise 0.
 
-<b>uint8_t testedFlags;</b>
+<b>uint16_t testedFlags;</b>
   * Use the above flags to check if a specific CPU flag is being tested (input) by this instruction. Only set if DF_FILL_EFLAGS is enabled, otherwise 0.
 
-<b>uint8_t undefinedFlags;</b>
+<b>uint16_t undefinedFlags;</b>
   * Use the above flags to check if a specific CPU flag is being undefined (output) by this instruction. Only set if DF_FILL_EFLAGS is enabled, otherwise 0.
 
 
