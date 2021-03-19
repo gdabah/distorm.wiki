@@ -106,7 +106,6 @@ for (int i = 0; i < sizeof(uint16_t); i++) {
   * The registers are categorized to register-classes such as:
 
 | AL, AH, AX, EAX, RAX | RM\_AX |
-|:---------------------|:-------|
 | CL, CH, CX, ECX, RCX | RM\_CX |
 | DL, DH, DX, EDX, RDX | RM\_DX |
 | BL, BH, BX, EBX, RBX | RM\_BX |
@@ -128,7 +127,6 @@ Note that RIP can be checked with the FLAG\_RIP\_RELATIVE. Segment registers hav
 The following three fields describe how the instruction affects the CPU flags.
 It's a simple bit mask that can be tested using the following values:
 |D\_ZF | Zero Flag |
-|:-----|:----------|
 |D\_SF | Sign Flag |
 |D\_CF | Carry Flag |
 |D\_OF | Overflow Flag |
