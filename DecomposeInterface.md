@@ -105,6 +105,8 @@ for (int i = 0; i < sizeof(uint16_t); i++) {
   * This field is not a replacement to the operands information! It is just a hint, hence a mask.
   * The registers are categorized to register-classes such as:
 
+| Registers Family | Mask Name |
+|---|---|
 | AL, AH, AX, EAX, RAX | RM\_AX |
 | CL, CH, CX, ECX, RCX | RM\_CX |
 | DL, DH, DX, EDX, RDX | RM\_DX |
@@ -126,6 +128,8 @@ Note that RIP can be checked with the FLAG\_RIP\_RELATIVE. Segment registers hav
 
 The following three fields describe how the instruction affects the CPU flags.
 It's a simple bit mask that can be tested using the following values:
+|Flag Name|Meaning|
+|---|---|
 |D\_ZF | Zero Flag |
 |D\_SF | Sign Flag |
 |D\_CF | Carry Flag |
